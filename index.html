@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>狗狗一点通 AI · 下载</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 16px 60px;
+    font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+    background: #f2f3f5; color: #173a5e;
+  }
+  .页 { max-width: 860px; margin: 0 auto; }
+  header {
+    background: #4a90d9; color: #fff; border-radius: 18px;
+    padding: 26px 28px; margin-bottom: 22px;
+  }
+  header h1 { margin: 0 0 8px; font-size: 26px; }
+  header p { margin: 0; color: #d8ecff; font-size: 14px; line-height: 1.7; }
+  .两栏 { display: flex; gap: 18px; flex-wrap: wrap; }
+  .卡 {
+    background: #fff; border-radius: 18px; padding: 24px 22px;
+    flex: 1 1 340px; box-shadow: 0 2px 14px rgba(23,58,94,.06);
+    display: flex; flex-direction: column;
+  }
+  .卡 h2 { margin: 0 0 6px; font-size: 20px; }
+  .标签 {
+    display: inline-block; font-size: 12px; padding: 2px 9px;
+    border-radius: 999px; margin-bottom: 12px;
+  }
+  .免费 .标签 { background: #e3f4d9; color: #2f6b16; }
+  .付费 .标签 { background: #fff0cc; color: #8a6d1f; }
+  .卡 p { font-size: 14px; line-height: 1.8; color: #46617c; margin: 0 0 14px; }
+  ul { font-size: 14px; line-height: 1.9; color: #46617c; margin: 0 0 16px; padding-left: 20px; }
+  a.按钮, button.按钮 {
+    display: block; text-align: center; text-decoration: none; cursor: pointer;
+    background: #4a90d9; color: #fff; border: 0; font-size: 16px; font-weight: bold;
+    padding: 14px 10px; border-radius: 12px; font-family: inherit; width: 100%;
+  }
+  a.按钮:hover { background: #3a7fc4; }
+  button.黄 { background: #ffcf5c; color: #5a3d00; }
+  button.黄:hover { background: #f5c040; }
+  .码框 {
+    border: 2px dashed #d5dde6; border-radius: 14px; padding: 18px;
+    text-align: center; color: #8a9bb0; font-size: 14px; margin-bottom: 14px;
+  }
+  .码框 img { max-width: 240px; width: 100%; display: block; margin: 0 auto; }
+  .价 { font-size: 34px; font-weight: bold; color: #e06c00; margin-bottom: 10px; }
+  .价 small { font-size: 14px; color: #8a9bb0; font-weight: normal; }
+  .细 { font-size: 13px; color: #8a9bb0; line-height: 1.8; margin-top: auto; }
+  footer {
+    margin-top: 26px; background: #fff; border-radius: 18px; padding: 22px 24px;
+    font-size: 13px; line-height: 1.9; color: #5b7591;
+  }
+  footer b { color: #173a5e; }
+  .指纹 { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: #46617c; word-break: break-all; }
+</style>
+</head>
+<body>
+<div class="页">
+
+  <header>
+    <h1>狗狗一点通 AI</h1>
+    <p>一个住在电脑里的狗狗聊天程序，用 Python 写的。双击就能开，不用装 Python，不用联网。<br>作者：狗狗一点通 · 刘雨晨</p>
+  </header>
+
+  <div class="两栏">
+
+    <div class="卡 免费">
+      <span class="标签">免费 · 谁都能下</span>
+      <h2>试用版</h2>
+      <p>功能一样全，只是聊满 10 句，狗狗会饿得说不出话，要等 30 秒才缓过来。</p>
+      <ul>
+        <li>全部话题：哈利·波特、蚂蚁、代码报错、电路</li>
+        <li>不会饿以外的任何限制</li>
+        <li>约 11 MB，解压即用</li>
+      </ul>
+      <a class="按钮" href="https://github.com/gougouyidiantong/dogai/raw/main/dogai-v1.0.0-lite.zip">下载试用版</a>
+      <p class="细">下载后如果杀毒软件弹蓝色框，点“更多信息 → 仍要运行”。程序没买数字签名，不是病毒。</p>
+    </div>
+
+    <div class="卡 付费">
+      <span class="标签">完整版 · 10 元</span>
+      <h2>完整版</h2>
+      <div class="价">10 元 <small>一次付，永久用</small></div>
+      <div class="码框">
+        <!-- 收款码图片放进来：把 付款码.png 一起上传到仓库根目录 -->
+        收款码正在上传中
+      </div>
+      <p>扫码付款，<b>不用加好友</b>。付完点下面的按钮就能拿走完整版。</p>
+      <button class="按钮 黄" onclick="location.href='https://github.com/gougouyidiantong/dogai/releases/download/v1.0.0/dogai-v1.0.0-full.zip'">我付好了，去下载完整版</button>
+      <p class="细">说实话：这个按钮不检查你有没有付钱，靠自觉。<br>愿意给就给，狗狗会记得你的好。</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <p><b>只从这一页下载。</b>别的地方发的“狗狗一点通 AI”都可能被人改过、塞了东西。</p>
+    <p><b>试用版指纹（MD5）：</b><br><span class="指纹">2201421CB0CF39C7A6866A69A531285D</span></p>
+    <p><b>完整版指纹（MD5）：</b><br><span class="指纹">F431D0CCC24FCAE0EFFDE17C05D18721</span></p>
+    <p>源码在 <a href="https://github.com/gougouyidiantong/dogai">github.com/gougouyidiantong/dogai</a>，谁都能看我是怎么写的。</p>
+  </footer>
+
+</div>
+</body>
+</html>
