@@ -10,7 +10,7 @@
 
 https://gougouyidiantong.github.io/dogai/
 
-或者点本页文件列表里的 `dogai-v1.0.0-lite.zip`。
+或者点本页文件列表里的 `dogai-v1.0.1-lite.zip`。
 
 试用版功能全，只是聊满 10 句狗狗会饿得说不出话，要等 30 秒才缓过来。
 
@@ -18,8 +18,8 @@ https://gougouyidiantong.github.io/dogai/
 
 | 文件 | 是什么 | 大小 |
 | --- | --- | --- |
-| dogai-v1.0.0-lite.zip | 试用版 | 11.1 MB |
-| dogai-v1.0.0-full.zip | 完整版 | 11.1 MB |
+| dogai-v1.0.1-lite.zip | 试用版 | 11.1 MB |
+| dogai-v1.0.1-full.zip | 完整版 | 11.1 MB |
 
 解压后双击 `狗狗一点通AI.exe` 就能用。
 
@@ -38,8 +38,8 @@ https://gougouyidiantong.github.io/dogai/
 ## 文件指纹（MD5）
 
 ```
-试用版 2201421CB0CF39C7A6866A69A531285D
-完整版 F431D0CCC24FCAE0EFFDE17C05D18721
+试用版 CF449AC4BF4DC452C8B554545FF7950B
+完整版 D6F775EBBE33AB5A46D8452270D8A9FE
 ```
 
 对不上就是被人改过了，别用。
